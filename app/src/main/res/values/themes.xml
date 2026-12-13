@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Dong_Ho" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/clock_primary</item>
+        <item name="colorOnPrimary">@color/clock_on_primary</item>
+        <item name="colorPrimaryContainer">@color/clock_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/clock_on_primary_container</item>
+
+        <item name="colorSecondary">@color/clock_secondary</item>
+        <item name="colorSecondaryContainer">@color/clock_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/clock_on_secondary_container</item>
+
+        <item name="android:colorBackground">@color/clock_bg</item>
+        <item name="colorSurface">@color/clock_bg</item>
+        <item name="colorSurfaceContainer">@color/clock_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/clock_surface_elevated</item>
+        <item name="colorSurfaceVariant">@color/clock_surface_variant</item>
+
+        <item name="colorOnSurface">@color/clock_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/clock_text_secondary</item>
+        <item name="colorOutlineVariant">@color/clock_outline</item>
+
+        <item name="colorError">@color/clock_error</item>
+        <item name="colorErrorContainer">@color/clock_error_container</item>
+        <item name="colorOnErrorContainer">@color/clock_on_error_container</item>
+
+        <item name="android:statusBarColor">@color/clock_bg</item>
+        <item name="android:navigationBarColor">@color/clock_surface</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+
+    <style name="Theme.Dong_Ho" parent="Base.Theme.Dong_Ho" />
+</resources>

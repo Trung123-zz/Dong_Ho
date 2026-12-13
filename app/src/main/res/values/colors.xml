@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Modern Phone Clock Palette -->
+    <color name="clock_bg">#0B0F17</color>
+    <color name="clock_surface">#141B29</color>
+    <color name="clock_surface_elevated">#1C2538</color>
+    <color name="clock_surface_variant">#1F293D</color>
+    <color name="clock_outline">#2A364F</color>
+
+    <color name="clock_primary">#5C9DFF</color>
+    <color name="clock_primary_container">#1B3258</color>
+    <color name="clock_on_primary">#061C3D</color>
+    <color name="clock_on_primary_container">#D6E6FF</color>
+
+    <color name="clock_secondary">#2DD4BF</color>
+    <color name="clock_secondary_container">#123836</color>
+    <color name="clock_on_secondary_container">#A7F3D0</color>
+
+    <color name="clock_text_primary">#F1F5F9</color>
+    <color name="clock_text_secondary">#94A3B8</color>
+
+    <color name="clock_error">#FF6B6B</color>
+    <color name="clock_error_container">#451A1F</color>
+    <color name="clock_on_error_container">#FFDAD9</color>
+
+    <color name="clock_lap_fastest">#34D399</color>
+    <color name="clock_lap_slowest">#FB7185</color>
+</resources>
